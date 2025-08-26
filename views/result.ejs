@@ -1,0 +1,13 @@
+<%- include("partials/header") %>
+
+<div class="card shadow p-4">
+  <% if (found) { %>
+    <h4 class="text-success">✅ آیتم پیدا شد</h4>
+    <p><strong>نوع:</strong> <%= item.type === "identity" ? "هویتی" : "عمومی" %></p>
+    <p><strong>توضیحات:</strong> <%= item.description %></p>
+  <% } else { %>
+    <h4 class="text-danger">❌ آیتمی با این کد یافت نشد</h4>
+  <% } %>
+</div>
+
+<%- include("partials/footer") %>

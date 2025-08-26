@@ -1,0 +1,17 @@
+<%- include("partials/header") %>
+
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card shadow p-4">
+      <h3 class="text-center mb-3">جستجوی آیتم گمشده</h3>
+      <form action="/search" method="post">
+        <div class="mb-3">
+          <input type="text" name="uniqueCode" class="form-control" placeholder="کد یکتا (مثلاً شماره کارت)" required>
+        </div>
+        <button class="btn btn-warning w-100">جستجو</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<%- include("partials/footer") %>
